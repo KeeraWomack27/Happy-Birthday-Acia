@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Aci!</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background-color: #f4f4f4;
+      }
+
+      h1 {
+        color: #333;
+        text-align: center;
+      }
+
+      .cursive {
+        font-family: 'Brush Script MT', cursive;
+        font-size: 1.5em;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .gallery {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-bottom: 20px;
+      }
+
+      .gallery img {
+        
+
+        width: 200px;
+        height: auto;
+        margin: 10px;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+      }
+
+      .upload-form {
+        text-align: center;
+      }
+
+      .upload-form input[type="file"] {
+        margin-bottom: 10px;
+      }
+
+      .upload-form button {
+        background-color: #4CAF50;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .upload-form button:hover {
+        background-color: #3e8e41;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Happy Birthday Acia!</h1>
+
+    <div class="cursive">
+      <p>Wishing you all the best on your special day! I've been working on this for a while so you'll probably gonna get this a bit later then your birthday so technically Happy Belated Birthday!</p>
+    </div>
+
+    <h2>Photo Gallery</h2>
+    <div class="gallery">
+      <img src="thumbnail_IMG_0050(1).jpg" alt="Image description" />
+      <img src="Screenshot_3-11-2025_165651_www.bing.com.jpeg" alt="Image description" />
+      <img src="placeholder-image.jpg" alt="Image 3">
+    </div>
+
+    <h2>Upload a Photo</h2>
+    <div class="upload-form">
+      <input type="file" id="imageUpload" accept="image/*">
+      <button onclick="uploadImage()">Upload</button>
+    </div>
